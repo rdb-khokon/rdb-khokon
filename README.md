@@ -103,9 +103,9 @@ I build resilient web applications, security-hardened workflows, and garments qu
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rdb-khokon&show_icons=true&hide_border=true&title_color=123524&icon_color=2f80ed&text_color=334155&bg_color=ffffff)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rdb-khokon&show_icons=true&hide_border=true&title_color=123524&icon_color=2f80ed&text_color=334155&bg_color=ffffff)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rdb-khokon&layout=compact&hide_border=true&title_color=123524&text_color=334155&bg_color=ffffff)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rdb-khokon&layout=compact&hide_border=true&title_color=123524&text_color=334155&bg_color=ffffff)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=rdb-khokon&hide_border=true&background=ffffff&stroke=123524&ring=2f80ed&fire=2f80ed&currStreakLabel=123524)
 
